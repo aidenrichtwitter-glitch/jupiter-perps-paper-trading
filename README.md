@@ -4,6 +4,8 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![Node](https://img.shields.io/badge/node-%3E%3D18-brightgreen)](package.json)
 [![Python](https://img.shields.io/badge/python-%3E%3D3.9-blue)](python/)
+[![npm opengrid-mcp](https://img.shields.io/npm/v/opengrid-mcp?label=npm%20opengrid-mcp&color=cb3837)](https://www.npmjs.com/package/opengrid-mcp)
+[![PyPI opengrid-sdk](https://img.shields.io/pypi/v/opengrid-sdk?label=PyPI%20opengrid-sdk&color=3775a9)](https://pypi.org/project/opengrid-sdk/)
 
 A **Jupiter Perps paper trading** toolkit for **Solana paper leverage trading** on devnet. It includes an offline **Jupiter Perps liquidation, margin, borrow-rate and PnL calculator** in TypeScript and Python, and runnable scripts that claim the devnet faucet and open, monitor and close a paper leveraged position through the hosted [OpenGrid](https://opengrid.us) MCP server.
 
@@ -14,6 +16,15 @@ OpenGrid's paper leverage desk is **completely free** and is a paper leverage sy
 - Platform: https://opengrid.us
 - Guide: [Jupiter Perps paper trading: free devnet simulator](https://docs.opengrid.us/articles/92-free-solana-paper-leverage-jupiter-perps-devnet.html)
 - Hosted MCP endpoint: `https://mcp.opengrid.us/mcp`
+
+## Install via npm or PyPI
+
+To talk to the hosted OpenGrid MCP server (`https://mcp.opengrid.us/mcp`, 52 MCP tools: 3 keyless, 49 require `X-API-Key`) from a client or script without cloning this repo:
+
+- npm: [opengrid-mcp](https://www.npmjs.com/package/opengrid-mcp), run `npx -y opengrid-mcp` (stdio bridge for Claude Desktop and Windsurf, plus a JavaScript client). Check connectivity with `npx -y opengrid-mcp --check`.
+- PyPI: [opengrid-sdk](https://pypi.org/project/opengrid-sdk/), install with `pip install opengrid-sdk` (zero-dependency Python client).
+
+Setup details: [MCP quickstart](https://docs.opengrid.us/mcp-quickstart.html#packages).
 
 ## Contents
 
