@@ -314,6 +314,10 @@ No. Paper results are practice. Nothing here is financial advice.
 - [Jupiter Perps devnet simulator: setup, test funds and exercises](https://docs.opengrid.us/articles/126-jupiter-perps-devnet-simulator-setup-test-funds-exercises.html)
 - [Perps liquidation calculator](https://docs.opengrid.us/tools/perps-liquidation-calculator.html)
 
+## For AI agents
+
+Coding agents: see [AGENTS.md](AGENTS.md). A machine-readable index of this repo is in [llms.txt](llms.txt).
+
 ## License
 
 [MIT](LICENSE)

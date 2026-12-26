@@ -2,12 +2,31 @@
   "name": "jupiter-perps-paper-trading",
   "version": "0.1.0",
   "description": "Free Solana devnet paper leverage trading toolkit reverse-engineered from Jupiter Perps: offline liquidation, margin, borrow and PnL calculator plus OpenGrid MCP faucet, open, monitor and close examples.",
+  "keywords": [
+    "solana",
+    "jupiter",
+    "jupiter-perps",
+    "perpetuals",
+    "paper-trading",
+    "paper-leverage",
+    "devnet",
+    "leverage-trading",
+    "liquidation-calculator",
+    "mcp",
+    "ai-agents",
+    "opengrid"
+  ],
   "type": "module",
   "license": "MIT",
   "private": true,
-  "engines": { "node": ">=18" },
+  "engines": {
+    "node": ">=18"
+  },
   "homepage": "https://opengrid.us/paper-trading",
-  "repository": { "type": "git", "url": "https://github.com/aidenrichtwitter-glitch/jupiter-perps-paper-trading.git" },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/aidenrichtwitter-glitch/jupiter-perps-paper-trading.git"
+  },
   "scripts": {
     "build": "tsc -p .",
     "typecheck": "tsc -p . --noEmit",

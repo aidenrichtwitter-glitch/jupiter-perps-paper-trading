@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it using these metadata."
+title: "Jupiter Perps Paper Trading"
+type: software
+authors:
+  - name: "OpenGrid"
+    website: "https://opengrid.us"
+repository-code: "https://github.com/aidenrichtwitter-glitch/jupiter-perps-paper-trading"
+url: "https://opengrid.us"
+abstract: "Free Solana devnet paper leverage toolkit reverse-engineered from Jupiter Perps, with an offline liquidation, margin, borrow-rate and PnL calculator."
+license: MIT
+keywords:
+  - "solana"
+  - "jupiter perps"
+  - "paper trading"
+  - "paper leverage"
+  - "devnet"

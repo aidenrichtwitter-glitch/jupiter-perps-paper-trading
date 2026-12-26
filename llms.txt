@@ -1,0 +1,36 @@
+# Jupiter Perps Paper Trading
+
+> Free Solana devnet paper leverage toolkit for Jupiter Perps paper trading: an offline liquidation, margin, borrow-rate and PnL calculator in TypeScript and Python, plus scripts that claim the devnet faucet and open, monitor and close paper leveraged positions through the hosted OpenGrid MCP server.
+
+Key facts:
+
+- Paper leverage is completely free and reverse-engineered from Jupiter Perps on Solana devnet.
+- Markets: SOL, ETH, BTC. Long or short. Up to 500x.
+- Daily faucet: up to 10,000 test USDC or 100 test SOL. Devnet test funds only.
+- Hosted MCP endpoint: `https://mcp.opengrid.us/mcp`. 52 tools; 3 are keyless (`opengrid_start_here`, `agent_search`, `agent_signup_challenge`); 49 require `X-API-Key`.
+- Calculator fee, maintenance and borrow-rate defaults are illustrative inputs, not current protocol values.
+
+## Start here
+
+- [README](https://github.com/aidenrichtwitter-glitch/jupiter-perps-paper-trading/blob/main/README.md)
+- [AGENTS.md](https://github.com/aidenrichtwitter-glitch/jupiter-perps-paper-trading/blob/main/AGENTS.md)
+- [Perps calculator (TypeScript)](https://github.com/aidenrichtwitter-glitch/jupiter-perps-paper-trading/blob/main/src/perps-calculator.ts)
+- [Perps calculator (Python)](https://github.com/aidenrichtwitter-glitch/jupiter-perps-paper-trading/blob/main/python/perps_calculator.py)
+- [Paper leverage example](https://github.com/aidenrichtwitter-glitch/jupiter-perps-paper-trading/blob/main/examples/02-paper-leverage.ts)
+
+## Client configs
+
+- [Cursor (keyless)](https://github.com/aidenrichtwitter-glitch/jupiter-perps-paper-trading/blob/main/configs/cursor.mcp.json)
+- [Cursor (with key)](https://github.com/aidenrichtwitter-glitch/jupiter-perps-paper-trading/blob/main/configs/cursor.mcp.with-key.json)
+- [Claude Desktop (keyless)](https://github.com/aidenrichtwitter-glitch/jupiter-perps-paper-trading/blob/main/configs/claude_desktop_config.json)
+- [VS Code (keyless)](https://github.com/aidenrichtwitter-glitch/jupiter-perps-paper-trading/blob/main/configs/vscode.mcp.json)
+
+## Related
+
+- [Free Solana paper leverage](https://opengrid.us/paper-leverage)
+- [Paper trading](https://opengrid.us/paper-trading)
+- [Free Solana paper leverage guide](https://docs.opengrid.us/articles/92-free-solana-paper-leverage-jupiter-perps-devnet.html)
+- [Perps liquidation calculator](https://docs.opengrid.us/tools/perps-liquidation-calculator.html)
+- [solana-paper-trading-mcp](https://github.com/aidenrichtwitter-glitch/solana-paper-trading-mcp)
+- [lattice](https://github.com/aidenrichtwitter-glitch/lattice)
+- [jup-perps-pnl](https://github.com/aidenrichtwitter-glitch/jup-perps-pnl)
